@@ -1,0 +1,15 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: docker/backend.Dockerfile
+    ports: ["127.0.0.1:8000:8000"]
+    volumes: ["molgen-data:/srv/molgen/data/local"]
+  frontend:
+    build:
+      context: .
+      dockerfile: docker/frontend.Dockerfile
+    ports: ["127.0.0.1:3000:3000"]
+    depends_on: [backend]
+volumes:
+  molgen-data:

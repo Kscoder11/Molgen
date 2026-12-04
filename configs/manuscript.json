@@ -1,0 +1,44 @@
+{
+  "source": "User-supplied build specification; PDF unavailable",
+  "architecture": {
+    "layers": 9,
+    "scalar_channels": 256,
+    "heads": 8,
+    "rbf": 32,
+    "cross_edge_cutoff_A": 6,
+    "atoms": [
+      "C",
+      "N",
+      "O",
+      "F",
+      "P",
+      "S",
+      "Cl",
+      "Br",
+      "I"
+    ]
+  },
+  "reward": {
+    "synthesis": 0.45,
+    "affinity": 0.35,
+    "physical": 0.2,
+    "ra_gate": 0.5,
+    "depth": 6,
+    "max_nodes": 500,
+    "vina_midpoint": -7,
+    "vina_temperature": 1.5,
+    "vina_exponent": 2,
+    "clash_tolerance_A": 0.5,
+    "max_strain_kcal_mol": 15,
+    "clash_coefficient": 0.5,
+    "strain_coefficient": 0.05
+  },
+  "optimization": {
+    "epsilon": 0.2,
+    "beta_kl": 0.01,
+    "learning_rate": 0.00001,
+    "iterations": 250,
+    "batch_size": 128,
+    "epochs": 4
+  }
+}

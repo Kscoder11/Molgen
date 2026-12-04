@@ -1,0 +1,5 @@
+-r requirements.txt
+meeko==0.7.1
+gemmi==0.7.3
+posebusters==0.5.1
+scipy==1.16.3
